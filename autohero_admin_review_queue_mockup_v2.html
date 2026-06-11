@@ -1,0 +1,88 @@
+<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Mockup of the AutoHero admin Dealer Review Queue page showing flagged records with conflict, duplicate, incomplete and classification filters, and an expanded record with approve and reject actions.</h2>
+<div style="border-radius:12px; overflow:hidden; border:1px solid var(--color-border-tertiary); font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; background:#ebebeb; color:#222;">
+  <!-- Top nav -->
+  <div style="background:#ffffff; display:flex; align-items:center; gap:18px; padding:10px 18px; flex-wrap:wrap;">
+    <span style="font-weight:900; font-style:italic; font-size:17px; letter-spacing:0.5px; color:#2c4a80;">AUTO<span style="color:#e8645a;">HERO</span><span style="font-size:9px; color:#555; font-style:normal;"> .COM.AU</span></span>
+    <span style="font-weight:700; font-size:11.5px; letter-spacing:0.5px; color:#222;">ADMINS</span>
+    <span style="font-weight:700; font-size:11.5px; letter-spacing:0.5px; color:#e8645a; border-bottom:2px solid #e8645a; padding-bottom:2px;">DEALERS</span>
+    <span style="font-weight:700; font-size:11.5px; letter-spacing:0.5px; color:#222;">CUSTOMERS</span>
+    <span style="font-weight:700; font-size:11.5px; letter-spacing:0.5px; color:#222;">QUOTE REQUESTS</span>
+    <span style="font-weight:700; font-size:11.5px; letter-spacing:0.5px; color:#222;">CONTENT</span>
+    <span style="font-weight:700; font-size:11.5px; letter-spacing:0.5px; color:#222;">BRANDS</span>
+  </div>
+  <!-- Dealers sub-nav -->
+  <div style="background:#3d5689; display:flex; gap:26px; padding:14px 22px; flex-wrap:wrap;">
+    <span style="color:#cfd9ec; font-size:12px; font-weight:600;">View Dealers</span>
+    <span style="color:#cfd9ec; font-size:12px; font-weight:600;">Bill All Dealers</span>
+    <span style="color:#cfd9ec; font-size:12px; font-weight:600;">Call Tracking</span>
+    <span style="color:#cfd9ec; font-size:12px; font-weight:600;">Email Marketing</span>
+    <span style="color:#cfd9ec; font-size:12px; font-weight:600;">Import Dealers</span>
+    <span style="color:#ffffff; font-size:12px; font-weight:800; border-bottom:2px solid #ffffff; padding-bottom:2px;">Review Queue <span style="background:#e8645a; border-radius:9px; padding:1px 7px; font-size:11px; margin-left:4px;">23</span></span>
+  </div>
+  <!-- Coral banner -->
+  <div style="background:#e8645a; padding:22px;">
+    <span style="color:#fff; font-weight:900; font-size:26px; letter-spacing:0.5px;">Dealer Review Queue</span>
+  </div>
+  <!-- Content -->
+  <div style="padding:16px 18px 18px; max-width:860px;">
+    <!-- Filter tabs -->
+    <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+      <span style="background:#3d5689; color:#fff; font-size:12px; font-weight:700; padding:5px 12px; border-radius:14px;">All (23)</span>
+      <span style="background:#fff; color:#3d5689; font-size:12px; font-weight:700; padding:5px 12px; border-radius:14px; border:1px solid #c8cfdd;">Conflicts (6)</span>
+      <span style="background:#fff; color:#3d5689; font-size:12px; font-weight:700; padding:5px 12px; border-radius:14px; border:1px solid #c8cfdd;">Duplicates (5)</span>
+      <span style="background:#fff; color:#3d5689; font-size:12px; font-weight:700; padding:5px 12px; border-radius:14px; border:1px solid #c8cfdd;">Incomplete (8)</span>
+      <span style="background:#fff; color:#3d5689; font-size:12px; font-weight:700; padding:5px 12px; border-radius:14px; border:1px solid #c8cfdd;">Classification (4)</span>
+      <span style="margin-left:auto;"><button onclick="sendPrompt('Remind me how bulk-approving high-confidence changes stays safe')" style="background:#3dae4a; color:#fff; border:none; font-size:12px; font-weight:700; padding:6px 12px; border-radius:6px; cursor:pointer;">✓ Approve 12 high-confidence</button></span>
+    </div>
+    <!-- Expanded record -->
+    <div style="background:#fff; border:1px solid #c8cfdd; border-left:4px solid #e8a23a; border-radius:8px; padding:12px 14px; margin-bottom:10px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span style="font-weight:800; font-size:14px;">Blair's Tyres Warilla <span style="font-weight:400; color:#666; font-size:12px;">— Warilla NSW 2528</span></span>
+        <span style="background:#fdf1dc; color:#9a6a12; font-size:11px; font-weight:700; padding:3px 9px; border-radius:10px;">CONFLICT — PHONE</span>
+      </div>
+      <div style="font-size:12.5px; margin-top:8px; line-height:1.7;">
+        Source A (ROH): <b>(02) 4295 1311</b> &nbsp;·&nbsp; Source B (Dynamic): <b>(02) 4925 1311</b><br>
+        <span style="color:#1d7a3c;">✓ Google Places confirms <b>(02) 4295 1311</b> — proposing Source A. Likely digit swap in Source B.</span>
+      </div>
+      <div style="display:flex; gap:8px; margin-top:10px;">
+        <button onclick="sendPrompt('Walk me through what happens in the system when I approve this phone conflict fix')" style="background:#3dae4a; color:#fff; border:none; font-size:12px; font-weight:700; padding:6px 14px; border-radius:6px; cursor:pointer;">Approve (02) 4295 1311</button>
+        <button onclick="sendPrompt('What happens when a reviewer rejects the AI proposed value and keeps the original?')" style="background:#fff; color:#444; border:1px solid #c8cfdd; font-size:12px; font-weight:700; padding:6px 14px; border-radius:6px; cursor:pointer;">Keep current</button>
+        <button style="background:#fff; color:#444; border:1px solid #c8cfdd; font-size:12px; font-weight:700; padding:6px 14px; border-radius:6px; cursor:pointer;">Skip</button>
+      </div>
+    </div>
+    <!-- Queue rows -->
+    <div style="background:#fff; border:1px solid #c8cfdd; border-radius:8px; overflow:hidden;">
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 14px; border-bottom:1px solid #e6e9f0; font-size:12.5px;">
+        <span style="flex:1; min-width:0;"><b>Bob Jane T-Marts Albury</b> <span style="color:#666;">— Albury NSW</span></span>
+        <span style="background:#fdf1dc; color:#9a6a12; font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; white-space:nowrap;">CONFLICT — STATE</span>
+        <span style="color:#666; font-size:11px; white-space:nowrap;">one source says VIC 2649</span>
+        <button style="background:#3d5689; color:#fff; border:none; font-size:11px; font-weight:700; padding:4px 12px; border-radius:5px; cursor:pointer;">Review</button>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 14px; border-bottom:1px solid #e6e9f0; font-size:12.5px;">
+        <span style="flex:1; min-width:0;"><b>Biloela Tyre Centre</b> <span style="color:#666;">— Biloela QLD</span></span>
+        <span style="background:#e3eefc; color:#2c5a9e; font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; white-space:nowrap;">DUPLICATE 98%</span>
+        <span style="color:#666; font-size:11px; white-space:nowrap;">2 sources, identical details — merge</span>
+        <button style="background:#3d5689; color:#fff; border:none; font-size:11px; font-weight:700; padding:4px 12px; border-radius:5px; cursor:pointer;">Review</button>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 14px; border-bottom:1px solid #e6e9f0; font-size:12.5px;">
+        <span style="flex:1; min-width:0;"><b>Blue Flame Automotive</b> <span style="color:#666;">— North Narrabeen NSW</span></span>
+        <span style="background:#fde7e4; color:#a33b30; font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; white-space:nowrap;">INCOMPLETE — PHONE</span>
+        <span style="color:#666; font-size:11px; white-space:nowrap;">was #ERROR! — Places found (02) 9913 3033</span>
+        <button style="background:#3d5689; color:#fff; border:none; font-size:11px; font-weight:700; padding:4px 12px; border-radius:5px; cursor:pointer;">Review</button>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 14px; border-bottom:1px solid #e6e9f0; font-size:12.5px;">
+        <span style="flex:1; min-width:0;"><b>4 Wheel Drive USA</b> <span style="color:#666;">— Bayswater WA</span></span>
+        <span style="background:#ece4f7; color:#5c3d94; font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; white-space:nowrap;">CLASSIFICATION</span>
+        <span style="color:#666; font-size:11px; white-space:nowrap;">accessories &amp; fitting — rubric ruling</span>
+        <button style="background:#3d5689; color:#fff; border:none; font-size:11px; font-weight:700; padding:4px 12px; border-radius:5px; cursor:pointer;">Review</button>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 14px; font-size:12.5px;">
+        <span style="flex:1; min-width:0;"><b>32 Ounce Engineering</b> <span style="color:#666;">— Willetton WA</span></span>
+        <span style="background:#fde7e4; color:#a33b30; font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; white-space:nowrap;">VERIFY — CALL</span>
+        <span style="color:#666; font-size:11px; white-space:nowrap;">may not be a tyre/mech shop; possible move</span>
+        <button style="background:#3d5689; color:#fff; border:none; font-size:11px; font-weight:700; padding:4px 12px; border-radius:5px; cursor:pointer;">Review</button>
+      </div>
+    </div>
+    <p style="font-size:11.5px; color:#777; margin:10px 2px 0;">Queue refreshed nightly · 12 high-confidence items eligible for bulk approval · avg review time 11s</p>
+  </div>
+</div>
